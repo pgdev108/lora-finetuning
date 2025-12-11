@@ -1,0 +1,78 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (very large - 8GB+ per model)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pb
+*.onnx
+*.tflite
+
+# Model directories (downloaded/cached models)
+src/medgemma_tuning/medgemma_4b_it/
+src/medgemma_tuning/medgemma-4b-it-scim-merged/
+src/siglip/siglip-scin/
+src/siglip/siglip-scin-balanced-50-100/
+src/siglip/siglip-scin-top-13-classes/
+
+# Training outputs and checkpoints
+outputs/
+src/medgemma_tuning/medgemma-fine-tuning-*/
+src/medgemma_tuning/*/checkpoint-*/
+
+# Datasets (large binary files)
+*.arrow
+*.parquet
+*.hdf5
+*.h5
+src/medgemma_tuning/scin_*/
+chunks/*.json
+
+# Weights & Biases
+wandb/
+*.wandb
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+
+# Large text files (if not needed)
+full_out_subject.txt
+lora_pefr_out_subject.txt
+linkedin_post_*.md

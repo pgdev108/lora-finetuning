@@ -1,0 +1,4 @@
+Patient Symptoms:
+{patient_symptoms}
+
+IMPORTANT: After providing your analysis, stop immediately. Do not write "Disclaimer" again. Your response is complete.

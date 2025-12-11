@@ -1,0 +1,8 @@
+{
+  "symptoms": "Patient: I'm a 32-year-old with an itchy red patch on my forearm for about 7 days.\nPatient: It started small after gardening and has slowly grown to ~3 cm across.\nPatient: It burns slightly after I shower and gets worse with heat.\nPatient: No fever. I do have seasonal allergies. No new soaps or lotions.\nPatient: I tried OTC hydrocortisone cream for 2 days with mild relief.\nPatient: No known drug allergies.",
+  "image_path": "https://mdmedicalclinics.com/wp-content/uploads/2025/09/image-2025-09-05T021140.308.jpg",
+  "max_new_tokens": 1024,
+  "temperature": 0.6,
+  "top_p": 0.9
+}
+
